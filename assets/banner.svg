@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="320" viewBox="0 0 1440 320" role="img" aria-labelledby="title desc">
+  <title id="title">KararVer</title>
+  <desc id="desc">Kaynakları birleştir. Seçenekleri karşılaştır. Source-aware comparison.</desc>
+  <rect width="1440" height="320" rx="22" fill="#17142c"/>
+  <rect x="0" y="296" width="1440" height="24" fill="#6c50da"/>
+  <rect x="64" y="61" width="70" height="70" rx="20" fill="#7659df"/>
+  <path d="M85 83v24m0-12h25m0-12v24" fill="none" stroke="#fff" stroke-width="3"/>
+  <circle cx="85" cy="82" r="5" fill="#7659df" stroke="#fff" stroke-width="3"/>
+  <circle cx="110" cy="108" r="5" fill="#7659df" stroke="#fff" stroke-width="3"/>
+  <text x="159" y="117" font-family="Segoe UI, Arial, sans-serif" font-size="61" font-weight="700" fill="#fff">kararver<tspan fill="#f38c71">.</tspan></text>
+  <text x="64" y="189" font-family="Segoe UI, Arial, sans-serif" font-size="29" fill="#ebe6fc">Kaynakları birleştir. Seçenekleri karşılaştır.</text>
+  <text x="65" y="237" font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#b5adce">Source-aware comparison · Java / Spring Boot / Next.js</text>
+  <path d="M1050 95h272M1050 160h272M1050 225h272" stroke="#49405f" stroke-width="2"/>
+  <rect x="1086" y="74" width="24" height="172" rx="7" fill="#6c50da"/>
+  <rect x="1156" y="112" width="24" height="134" rx="7" fill="#9a86e9"/>
+  <rect x="1226" y="50" width="24" height="196" rx="7" fill="#f38c71"/>
+</svg>
